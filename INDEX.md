@@ -6,6 +6,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2026-12-29 | [Linux runbook: the USB-A repeater, the headset, adrenotop](docs/linux-runbook-2026-12-29.md) |
 | 2026-12-27 | [Linux runbook: does the USB-A port need LDO7_B?](docs/linux-runbook-usb-a-rail-2026-12-27.md) |
 | 2026-12-27 | [Linux runbook: the second version of the upstream device tree](docs/linux-runbook-board-v2-2026-12-27.md) |
 | 2026-12-27 | [Linux runbook: what the fixes for -39 still need](docs/linux-runbook-39-prep-2026-12-27.md) |
@@ -73,6 +74,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-01 | [Kernel `-40`, January 1, 2027](docs/kernel-40-2027-01-01.md) |
 | 2026-12-27 | [Kernel -39: what is in it](docs/kernel-39-2026-12-27.md) |
 | 2026-12-27 | [Kernel -38: every open item](docs/kernel-38-review-2026-12-27.md) |
 | 2026-12-27 | [Kernel -38: causes of what is still wrong](docs/kernel-38-causes-2026-12-27.md) |
