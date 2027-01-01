@@ -1,0 +1,6 @@
+captures/*/private/
+captures/*/drivers/
+captures/*/driverstore/
+captures/*/firmware/
+captures/*/efi/
+__pycache__/
