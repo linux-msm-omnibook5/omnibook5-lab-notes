@@ -44,6 +44,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-01 | [Kernel `-40`: results, January 1, 2027](docs/runbook-results-40-2027-01-01.md) |
 | 2026-12-27 | [Kernel -39: first results](docs/runbook-results-39-2026-12-27.md) |
 | 2026-12-27 | [Results on kernel -38, part 1: what runs unattended](docs/runbook-results-38-2026-12-27.md) |
 | 2026-12-27 | [Results of Kernel -37](docs/runbook-results-37-2026-12-27.md) |
@@ -138,6 +139,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-01 | [Headset: the empty recordings come from the SoundWire controller's capture port, January 1, 2027](docs/headset-capture-port-2027-01-01.md) |
 | 2026-12-27 | [The audio DSP stall: what is stuck](docs/audio-dsp-stall-2026-12-27.md) |
 | 2026-11-21 | [Headset: the 7.4 codec node, the jack and the left/right swap](docs/headset-2026-11-21.md) |
 | 2026-11-10 | [Speaker protection for the WSA8845 speakers](docs/speaker-protection-2026-11-10.md) |
@@ -171,6 +173,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-01 | [What uses the power when idle and asleep, January 1, 2027](docs/power-idle-2027-01-01.md) |
 | 2026-12-27 | [Waking up on -37, and a Freeze](docs/wake-from-sleep-2026-12-27.md) |
 | 2026-12-27 | [Power: Linux against Windows](docs/power-comparison-2026-12-27.md) |
 | 2026-12-27 | [Does every device sleep deeply and wake up again?](docs/device-power-2026-12-27.md) |
@@ -241,6 +244,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-01 | [Brief for the Windows side: headset, USB-A, idle and sleep power, January 1, 2027](docs/windows-brief-2027-01-01.md) |
 | 2026-12-27 | [For the Windows Side: Waking Up](docs/windows-wake-brief-2026-12-27.md) |
 | 2026-12-27 | [For the Windows Side: Speaker Pops and CPU Speed](docs/windows-speaker-pop-brief-2026-12-27.md) |
 | 2026-12-27 | [Answers from the Windows Side: Waking, CPU Speed, Speaker Pops](docs/windows-answers-2026-12-27.md) |
