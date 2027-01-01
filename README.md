@@ -1,9 +1,9 @@
 # Lab notes: Linux on the HP OmniBook 5 16
 
-The dated record of [linux-hp-omnibook-5-glymur](https://github.com/theflyingrahul/linux-hp-omnibook-5-glymur): what was
+The dated record of [linux-hp-omnibook-5-glymur](https://github.com/linux-msm-omnibook5/linux-hp-omnibook-5-glymur): what was
 tried on the laptop, what happened, and the logs that show it. Mounted there at `notes`.
 
-**For how things are today, read the main repository's [status](https://github.com/theflyingrahul/linux-hp-omnibook-5-glymur/blob/main/docs/status.md).**
+**For how things are today, read the main repository's [status](https://github.com/linux-msm-omnibook5/linux-hp-omnibook-5-glymur/blob/main/docs/status.md).**
 A note here says what was known on its date. Some were proven wrong later.
 
 | Path | Contents |
@@ -29,9 +29,9 @@ They were written when everything was one repository:
 | The note says | It is now in |
 | --- | --- |
 | `docs/...`, `captures/...` | this repository |
-| `patches/...`, or `backports/...`, `upstream/...`, `glymur-bringup/...` | [omnibook5-kernel-patches](https://github.com/theflyingrahul/omnibook5-kernel-patches) |
-| `dts/...` | [omnibook5-devicetree](https://github.com/theflyingrahul/omnibook5-devicetree) |
-| `scripts/...`, `boards/...` | the main repository; the tools of the first weeks in [omnibook5-evidence-tools](https://github.com/theflyingrahul/omnibook5-evidence-tools) |
+| `patches/...`, or `backports/...`, `upstream/...`, `glymur-bringup/...` | [omnibook5-kernel-patches](https://github.com/linux-msm-omnibook5/omnibook5-kernel-patches) |
+| `dts/...` | [omnibook5-devicetree](https://github.com/linux-msm-omnibook5/omnibook5-devicetree) |
+| `scripts/...`, `boards/...` | the main repository; the tools of the first weeks in [omnibook5-evidence-tools](https://github.com/linux-msm-omnibook5/omnibook5-evidence-tools) |
 | `docs/status.md` | until 2026-12-29: [`docs/status-until-2026-12-29.md`](docs/status-until-2026-12-29.md) |
 
 Every file as it was on any date is in the main repository's history.
