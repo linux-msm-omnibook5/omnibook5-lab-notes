@@ -6,6 +6,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-01 | [Linux runbook, January 1, 2027: kernel `-40`, the USB-A repeater, the headset](docs/linux-runbook-2027-01-01.md) |
 | 2026-12-29 | [Linux runbook: the USB-A repeater, the headset, adrenotop](docs/linux-runbook-2026-12-29.md) |
 | 2026-12-27 | [Linux runbook: does the USB-A port need LDO7_B?](docs/linux-runbook-usb-a-rail-2026-12-27.md) |
 | 2026-12-27 | [Linux runbook: the second version of the upstream device tree](docs/linux-runbook-board-v2-2026-12-27.md) |
@@ -75,6 +76,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-01 | [Kernel `-41`, January 1, 2027](docs/kernel-41-2027-01-01.md) |
 | 2027-01-01 | [Kernel `-40`, January 1, 2027](docs/kernel-40-2027-01-01.md) |
 | 2026-12-27 | [Kernel -39: what is in it](docs/kernel-39-2026-12-27.md) |
 | 2026-12-27 | [Kernel -38: every open item](docs/kernel-38-review-2026-12-27.md) |
@@ -245,6 +247,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 | Date | Note |
 | --- | --- |
 | 2027-01-01 | [Brief for the Windows side: headset, USB-A, idle and sleep power, January 1, 2027](docs/windows-brief-2027-01-01.md) |
+| 2027-01-01 | [What HP's Windows driver does differently, January 1, 2027](docs/windows-answers-2027-01-01.md) |
 | 2026-12-27 | [For the Windows Side: Waking Up](docs/windows-wake-brief-2026-12-27.md) |
 | 2026-12-27 | [For the Windows Side: Speaker Pops and CPU Speed](docs/windows-speaker-pop-brief-2026-12-27.md) |
 | 2026-12-27 | [Answers from the Windows Side: Waking, CPU Speed, Speaker Pops](docs/windows-answers-2026-12-27.md) |

@@ -5,6 +5,8 @@ The bring-up's dated log, newest first, moved here from the README on
 in [`status.md`](https://github.com/linux-msm-omnibook5/linux-hp-omnibook-5-glymur/blob/main/docs/status.md); the detailed evidence is in the dated notes in
 this directory.
 
+**2027-01-01, evening: what HP's driver does differently with the headset.** Read from HP's Windows driver and its calibration file. For the empty recordings there is one difference that Qualcomm's newest tree shares, and for the silent jack one in how the bus is stopped; the swapped sides have only weaker leads. Kernel `-41` has six patches from it, also one for the USB-A repeater; not started yet ([kernel -41](kernel-41-2027-01-01.md)). See [the answers](windows-answers-2027-01-01.md).
+
 **2027-01-01: kernel `-40` built on a rented machine.** On qcom-next `67aa54e02ff6`, with the SSD's power setting, the charger state and two small fixes; 13 minutes and $0.09 on AWS. Not started yet. [Kernel -40](kernel-40-2027-01-01.md).
 
 **2026-12-29: one device tree, with the USB-A repeater in it.** The chip at `0x6f` is a Diodes PI3EUSB1100 or 1101: its address and HP's register table fit the datasheet, and its reset is GPIO 8, as on Qualcomm's board. The tree describes it, and LDO7_B no longer has to stay on. The minimal, lab and probe trees are gone; the menu's fallback is now the last kernel and tree that started well. The headset test checks a suspect for the empty recordings. Not booted yet. See [`usb-a-repeater-test-2026-12-29.md`](usb-a-repeater-test-2026-12-29.md) and the [runbook](https://github.com/linux-msm-omnibook5/linux-hp-omnibook-5-glymur/blob/cd6c7f91490af7e5630e60203c029f408c108b40/docs/linux-runbook-2026-12-29.md).
