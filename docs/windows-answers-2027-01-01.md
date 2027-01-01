@@ -8,6 +8,10 @@ newest tree of Qualcomm's audio developer (`srini/glymur`, `ab8bdbc65760`).
 one in how the bus is stopped. For the swapped sides there are only weaker leads. Patches for the first two are written and
 compile; none has run on the laptop.
 
+**HP's driver is evidence, not a model.** On Windows the owner hears the headset pop all through playback, often, until a restart,
+and on one start the F9 light and the microphone did not work. Windows' logs show nothing about either. So a setting of HP's
+needs a second reason here: a measurement, or Qualcomm's own newest code.
+
 ## The headset's ports
 
 HP's values are record `0x0800008d` of the calibration file: for each stream the controller's port, then the codec's. The
