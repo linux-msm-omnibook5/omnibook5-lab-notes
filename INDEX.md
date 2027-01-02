@@ -141,6 +141,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-01 | [Headset: how to find out why left and right swap, January 1, 2027](docs/headset-sides-2027-01-01.md) |
 | 2027-01-01 | [Headset: the empty recordings come from the SoundWire controller's capture port, January 1, 2027](docs/headset-capture-port-2027-01-01.md) |
 | 2026-12-27 | [The audio DSP stall: what is stuck](docs/audio-dsp-stall-2026-12-27.md) |
 | 2026-11-21 | [Headset: the 7.4 codec node, the jack and the left/right swap](docs/headset-2026-11-21.md) |
