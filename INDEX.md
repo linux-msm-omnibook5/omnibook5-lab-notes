@@ -76,6 +76,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-02 | [Kernel `-43`, January 2, 2027](docs/kernel-43-2027-01-02.md) |
 | 2027-01-02 | [Kernel `-42` and Mesa 27.0-devel, January 2, 2027](docs/kernel-42-2027-01-02.md) |
 | 2027-01-01 | [Kernel `-41`, January 1, 2027](docs/kernel-41-2027-01-01.md) |
 | 2027-01-01 | [Kernel `-40`, January 1, 2027](docs/kernel-40-2027-01-01.md) |
