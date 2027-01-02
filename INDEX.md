@@ -158,6 +158,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-02 | [The charging controller's firmware, function by function, January 2, 2027](docs/charger-firmware-audit-2027-01-02.md) |
 | 2026-12-29 | [The USB-A port's repeater and the one device tree](docs/usb-a-repeater-test-2026-12-29.md) |
 | 2026-12-28 | [The receiver in the USB-A port on -39](docs/usb-a-receiver-2026-12-28.md) |
 | 2026-12-17 | [Battery charge limit: "Maximise charge" stops charging](docs/charge-limit-2026-12-17.md) |
@@ -176,6 +177,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-02 | [Waking at a set time: HP's firmware can do it, January 2, 2027](docs/wake-timer-2027-01-02.md) |
 | 2027-01-01 | [What uses the power when idle and asleep, January 1, 2027](docs/power-idle-2027-01-01.md) |
 | 2026-12-27 | [Waking up on -37, and a Freeze](docs/wake-from-sleep-2026-12-27.md) |
 | 2026-12-27 | [Power: Linux against Windows](docs/power-comparison-2026-12-27.md) |
