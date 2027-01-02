@@ -263,6 +263,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-02 | [Sleep power: what Windows really uses, January 2, 2027](docs/sleep-power-windows-2027-01-02.md) |
 | 2026-12-29 | [Project Status](docs/status-until-2026-12-29.md) |
 | 2026-09-26 | [Whole-System Live Inventory](docs/system-inventory-results-2026-09-26.md) |
 | 2026-09-26 | [ACPI Keyboard/Touchpad Test Kit](docs/acpi-input-test-2026-09-26.md) |
