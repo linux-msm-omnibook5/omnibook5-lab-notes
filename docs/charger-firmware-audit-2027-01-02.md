@@ -22,8 +22,9 @@ USB-C and DisplayPort, and the registers for the standby message.
 reaching it. Awake this is harmless: Linux shuts down earlier. Asleep, unsaved work is lost. Before that the firmware marks the battery
 as critical (bit 3 of the battery's state, `BattMngrStateMachineLevel_CheckForLowBattery`) and treats it as a change of state, which it
 normally reports. Linux' battery driver does not let any of its messages end a sleep. So the way to fix it is there: wake for
-this one change, as the USB-C service does for its own. Not shown yet: that the message is also sent during standby. The
-wake timer, with a look at the battery every hour or so, is only the second choice.
+this one change, as the USB-C service does for its own (`0209`). Going to standby does not stop the message: only a closed channel or
+a request that Linux never sends clears the flag for it. Not shown yet on the laptop. Do **not** set a limit for it in the request:
+that silences the warning ([why](kernel-42-2027-01-02.md)).
 
 **Without the new kernel** charging can already be stopped with the charge limit: above the limit the laptop runs from the charger
 and the battery stays at 0 W ([measured](charge-limit-2026-12-17.md)). It works only for limits of 55 % or more; `0200` works at any level.
