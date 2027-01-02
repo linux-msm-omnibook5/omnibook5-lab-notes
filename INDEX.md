@@ -76,6 +76,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-02 | [Kernel `-42` and Mesa 27.0-devel, January 2, 2027](docs/kernel-42-2027-01-02.md) |
 | 2027-01-01 | [Kernel `-41`, January 1, 2027](docs/kernel-41-2027-01-01.md) |
 | 2027-01-01 | [Kernel `-40`, January 1, 2027](docs/kernel-40-2027-01-01.md) |
 | 2026-12-27 | [Kernel -39: what is in it](docs/kernel-39-2026-12-27.md) |
@@ -119,6 +120,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 
 | Date | Note |
 | --- | --- |
+| 2027-01-02 | [The firmware's own boot logo on a device-tree boot, January 2, 2027](docs/boot-logo-device-tree-2027-01-02.md) |
 | 2026-12-25 | [DisplayPort Interrupt Storm After Unplugging a Hub](docs/displayport-interrupt-storm-2026-12-25.md) |
 | 2026-12-25 | [DisplayPort (HDMI) audio, 2026-12-25](docs/displayport-audio-2026-12-25.md) |
 | 2026-11-06 | [GPU management unit and the clock controllers' sync_state](docs/gmu-sync-state-2026-11-06.md) |
@@ -266,6 +268,7 @@ Newest first in each topic. Made by `make-index.py`; run it again after adding a
 | Date | Note |
 | --- | --- |
 | 2027-01-02 | [Sleep power: what Windows really uses, January 2, 2027](docs/sleep-power-windows-2027-01-02.md) |
+| 2027-01-02 | [What others have found for our open items, January 2, 2027](docs/open-items-upstream-2027-01-02.md) |
 | 2026-12-29 | [Project Status](docs/status-until-2026-12-29.md) |
 | 2026-09-26 | [Whole-System Live Inventory](docs/system-inventory-results-2026-09-26.md) |
 | 2026-09-26 | [ACPI Keyboard/Touchpad Test Kit](docs/acpi-input-test-2026-09-26.md) |

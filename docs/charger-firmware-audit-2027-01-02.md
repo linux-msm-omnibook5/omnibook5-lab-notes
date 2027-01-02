@@ -18,14 +18,25 @@ USB-C and DisplayPort, and the registers for the standby message.
 | Lid setting, `0x3022c`, and the states "hibernated" (4) and "off" (5) in `0x30150` | let the lid start a laptop that is off | open, see below |
 | USB power while off, shipping mode, start when the charger comes (`0x4010c` to `0x4012c`) | settings of HP's BIOS | leave them to the BIOS |
 
-**A laptop asleep on battery loses power without warning.** The firmware cuts the power at 0 %, 60 s after reaching it, and does
-not wake the laptop before that. Awake this is harmless: Linux shuts down earlier. Asleep, unsaved work is lost. Two ways: the
-trip point above, if its message ends a sleep, or a look at the battery every hour or so with the wake timer. Both need the
-wake path to work, so the test of `0199` comes first.
+**A laptop asleep on battery loses power, and Linux sleeps through the warning.** The firmware cuts the power at 0 %, 60 s after
+reaching it. Awake this is harmless: Linux shuts down earlier. Asleep, unsaved work is lost. Before that the firmware marks the battery
+as critical (bit 3 of the battery's state, `BattMngrStateMachineLevel_CheckForLowBattery`) and treats it as a change of state, which it
+normally reports. Linux' battery driver does not let any of its messages end a sleep. So the way to fix it is there: wake for
+this one change, as the USB-C service does for its own. Not shown yet: that the message is also sent during standby. The
+wake timer, with a look at the battery every hour or so, is only the second choice.
+
+**Without the new kernel** charging can already be stopped with the charge limit: above the limit the laptop runs from the charger
+and the battery stays at 0 W ([measured](charge-limit-2026-12-17.md)). It works only for limits of 55 % or more; `0200` works at any level.
 
 **The lid.** With Windows, HP's tables tell the controller before sleep or shutdown whether the lid was closed, so that opening it can start
 the laptop. Linux tells it nothing. Whether that matters depends on the BIOS, which may set the state "off" itself. Question for the
 owner: does opening the lid start the laptop after a shutdown in Windows? In Linux?
+
+**What HP's BIOS offers** (F.06, settings read through HP's Windows interface on January 2, 2027): "Power on When Lid is opened" exists
+and is on, so a start by the lid is meant to work. "Adaptive Battery Extender" is on, its status "Not Activated". There is no
+entry for a charge limit: the 80 % limit of the charging firmware is there but switched off, and only Linux offers it. HP does not
+explain the Extender; its text for the similarly named "Adaptive Battery Optimizer" speaks of protective measures after certain use.
+Not checked: whether it works the same under Linux.
 
 ## Different from Windows, and right
 
@@ -54,12 +65,26 @@ controller, not by the EC.
 The firmware of Wi-Fi, video, audio, GPU and the secure world was not gone through this way. Only the parts named in earlier notes
 are known there.
 
+## Checked a second time, the same day
+
+Right: the timer's message does not depend on the power source and is held back only by the newer alerts; 0 puts the timers into a mode
+in which they cannot be cleared; the charge limit is stored, and pausing the charge is not.
+
+Wrong or not proven, and corrected:
+
+- `0200` wrote "normal" at every shutdown. To the firmware that also means "charge rate 100 %, input current up to 7 A on all ports".
+  It now writes only if the charge was paused. That the setting outlives a restart was a guess: it is kept in memory only.
+- "HP's Windows software uses it": HP's tables offer it, no user of it was found.
+- `0201` did not check the sums of the tables it reads. It does now; a wrong one is refused (tested).
+- `0199`: if the alarm-only clock came before the real one, it would become `rtc0`, and Linux would take the time at the start from
+  itself. The `rtc0` alias of our device tree does not reserve the number in the kernel's clock code, as it does for I2C, SPI and MMC. The
+  answer comes 1 s late, so it is unlikely. The right place for a fix is `rtc_device_get_id()`.
+
 ## Patches
 
 - `0199`: the clock driver offers an alarm where the firmware has no clock. A late answer is no longer taken for the next one.
 - `0200`: a new small driver adds `charge_behaviour` to the battery: `auto`, `inhibit-charge`, `force-discharge`. It asks the firmware what it
-  supports (HP's settings file has both switched on) and goes back to `auto` at shutdown, because the firmware would keep the
-  setting and Windows would not charge.
+  supports (HP's settings file has both switched on) and goes back to `auto` at shutdown if it was in use.
 
 Both compile without warnings (W=1). `test-wake-timer.sh` gave the right verdict in six made-up cases.
 
